@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there, I'm Ratana Tang!
 
-<!--
-**monyratana-tang/monyratana-tang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 📚 Currently pursing a **MS in Marketing** at the Univeristy of Houston
 
-Here are some ideas to get you started:
+- 🌱 I'm currently learning **R and Python**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📫 How to reach me **monyratana.t@gmail.com**
+
+- ⚡ Fun fact **I want to get a certification in gemology!**
+
+- 👨‍💻 All of my projects are available at **[https://rtang2703.wixsite.com/monyratanatang](https://rtang2703.wixsite.com/monyratanatang)**
+
+- 📝 I regularly write articles on **[https://rtang2703.wixsite.com/mind-the-gap-archi](https://rtang2703.wixsite.com/mind-the-gap-archi)**
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/https://www.linkedin.com/in/monyratana-tang/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/monyratana-tang/" height="30" width="40" /></a>
+</p>
+
